@@ -140,6 +140,8 @@
   - 关键词：Tool Result、Output Schema、结构化返回、错误语义、结果验证、Agent Tooling
 - [Tool Retry & Idempotency｜让 Agent 重试时避免重复执行](./tools/tool-retry-and-idempotency.md)
   - 关键词：Tool Retry、Idempotency、幂等、重复执行、状态核实、操作恢复
+- [Chrome DevTools MCP｜让 AI 从看到页面走向定位问题](./tools/chrome-devtools-mcp-browser-diagnostics.md)
+  - 关键词：Chrome DevTools MCP、浏览器诊断、性能分析、网络请求、修复验证、Vibe Coding
 
 ---
 
