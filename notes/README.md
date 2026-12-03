@@ -54,6 +54,8 @@
   - 关键词：Hallmark、Design Skill、真实素材、用户任务、页面结构、Vibe Coding
 - [Superpowers｜让多个编程 Skill 凭证据接力](./skills/superpowers-evidence-based-skill-handoffs.md)
   - 关键词：Superpowers、Coding Agent、Skill 编排、任务交接、开发验证
+- [Last30Days｜怎样判断一个话题真的在升温](./skills/last30days-skill-cross-source-trend-research.md)
+  - 关键词：Last30Days、Agent Skill、趋势研究、内容选题、跨来源核验
 
 ---
 
