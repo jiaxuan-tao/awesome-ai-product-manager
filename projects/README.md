@@ -106,3 +106,5 @@
   - 关键词：Graphify、代码知识图谱、调用关系、修改影响、静态分析、Vibe Coding
 - [HyperFrames｜把产品演示视频变成可以继续修改的工程](./hyperframes-editable-product-demo-video.md)
   - 关键词：HyperFrames、产品演示、代码化视频、局部修订、视频渲染
+- [AutoClip｜AI 剪出十段视频，人怎么挑出值得发的两段](./autoclip-long-video-clip-selection.md)
+  - 关键词：AutoClip、AI 视频切片、长视频选段、语境核验、人工审阅
