@@ -108,3 +108,5 @@
   - 关键词：HyperFrames、产品演示、代码化视频、局部修订、视频渲染
 - [AutoClip｜AI 剪出十段视频，人怎么挑出值得发的两段](./autoclip-long-video-clip-selection.md)
   - 关键词：AutoClip、AI 视频切片、长视频选段、语境核验、人工审阅
+- [Orca｜多个编程 Agent 各自做完，怎么确认能一起交付](./orca-parallel-agent-integration.md)
+  - 关键词：Orca、Coding Agent、Git Worktree、并行开发、跨仓库验收
