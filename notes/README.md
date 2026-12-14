@@ -100,6 +100,8 @@
   - 关键词：Personal Agent、定时任务、Heartbeat、运行状态、结果投递、通知体验
 - [Agent Compensation｜任务失败后，如何处理已经完成的操作](./workflows/agent-compensation-partial-failure-recovery.md)
   - 关键词：Agent Compensation、补偿操作、部分失败、执行恢复、不可逆动作、AI Workflow
+- [Batch API｜哪些 AI 任务值得等到明天？](./workflows/batch-api-deferred-ai-workflows.md)
+  - 关键词：Batch API、异步推理、业务截止时间、部分结果、交付验收
 
 ---
 
